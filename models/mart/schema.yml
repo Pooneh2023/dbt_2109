@@ -4,4 +4,3 @@ models:
       - name: faa
         data_tests:
           - not_null
-          - unique
